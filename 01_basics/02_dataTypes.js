@@ -15,7 +15,7 @@ let isLoggedIn = false
 let state;
 
 // -----Primitive data types-----
-// number => 2 to poewr 53
+// number => 2 to power 53
 // big int
 // string => ""
 // boolean  => true/false
